@@ -1,4 +1,4 @@
-# 🌺 Botanical Point-Lines Studio
+# 🌺 Flower Garden | Hrishi
 
 An interactive WebGL experience that renders beautiful flowers entirely from points and lines — no 3D models, no external libraries.
 
